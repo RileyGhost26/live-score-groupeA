@@ -1,0 +1,47 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+header {
+  padding: 1.5rem;
+  text-align: center;
+  background: linear-gradient(90deg, #f77f00, #009e60);
+}
+
+header h1 {
+  margin-bottom: 0.4rem;
+}
+
+table {
+  width: 90%;
+  max-width: 640px;
+  margin: 2rem auto;
+  border-collapse: collapse;
+  background: #1e293b;
+}
+
+th, td {
+  padding: 0.7rem;
+  text-align: center;
+  border-bottom: 1px solid #334155;
+}
+
+th {
+  background: #334155;
+}
+
+tbody tr:first-child {
+  background: #f77f0033;
+  font-weight: bold;
+}
+
+
+#leader {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fbbf24;
+}
