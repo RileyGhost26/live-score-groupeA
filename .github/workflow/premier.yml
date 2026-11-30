@@ -8,5 +8,5 @@ jobs:
     - name: Dire bonjour
       run: echo "Bonjour depuits Github Action"
     - name: Dernier commit
-      name: git log --oneline -1
+      run: git log --oneline -1
 
